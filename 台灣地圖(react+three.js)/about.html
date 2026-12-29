@@ -1,0 +1,91 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>專案介紹｜台灣智慧城市數據大腦</title><style>:root{color-scheme:dark}body{margin:0;background:#061233;color:#e6f0ff;font:16px/1.8 "Microsoft JhengHei","PingFang TC",sans-serif;padding:24px 16px}main{max-width:780px;margin:auto}h1{color:#ffc857}h2{border-bottom:1px solid #1f4a99;margin-top:32px}a{color:#38d6ff}table{border-collapse:collapse;width:100%}th,td{border:1px solid #1f4a99;padding:6px 10px;text-align:left;vertical-align:top}code{background:#10306e;padding:2px 5px;border-radius:3px}</style></head><body><main><p><a href="./index.html">← 開啟地圖</a></p><h1>台灣智慧城市數據大腦</h1>
+<p>以台澎金馬 3D 地圖呈現人口、面積與 GDP 的互動式數據大屏。版面概念參考 <a href="https://github.com/knight-L/sc-datav">knight-L/sc-datav</a>，程式另行撰寫。</p>
+<h2>主要功能</h2>
+<ul>
+<li><strong>全台地圖</strong>：22 個縣市，名稱以光柱托起，顏色深淺代表人口密度。</li>
+<li><strong>指向查看</strong>：滑鼠指到的縣市會凸起，並顯示人口、面積與 GDP（估）。</li>
+<li><strong>下鑽行政區</strong>：點擊縣市可查看其鄉鎮市區，指向可看人口與面積。</li>
+<li><strong>資訊欄連動</strong>：兩側半透明面板顯示排行、總覽與人口占比，隨選取範圍更新。</li>
+<li><strong>離島集中排列</strong>：連江、金門、澎湖的行政區圖會向中央靠攏。</li>
+</ul>
+<h2>操作方式</h2>
+<table>
+<thead>
+<tr>
+<th>動作</th>
+<th>電腦</th>
+<th>手機</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>查看資料</td>
+<td>滑鼠指向</td>
+<td>點一下</td>
+</tr>
+<tr>
+<td>進入縣市</td>
+<td>點擊，或用下拉選單</td>
+<td>再點一下</td>
+</tr>
+<tr>
+<td>旋轉與俯仰</td>
+<td>左鍵拖曳、↺ ↻</td>
+<td>單指拖曳</td>
+</tr>
+<tr>
+<td>縮放</td>
+<td>滾輪、＋ －</td>
+<td>雙指開合</td>
+</tr>
+<tr>
+<td>平移</td>
+<td>右鍵或 Shift 拖曳</td>
+<td>雙指拖曳</td>
+</tr>
+<tr>
+<td>返回全台</td>
+<td>「返回全台灣」或 Esc</td>
+<td>「返回全台灣」</td>
+</tr>
+</tbody>
+</table>
+<p>「重置視角」可回到預設畫面。</p>
+<h2>資料來源</h2>
+<table>
+<thead>
+<tr>
+<th>項目</th>
+<th>來源與算法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>人口</td>
+<td>內政部戶政司村里戶籍資料（115 年 11 月），取自 <a href="https://github.com/itrs821/taiwan-population-split">itrs821/taiwan-population-split</a>，加總為鄉鎮市區與縣市</td>
+</tr>
+<tr>
+<td>界線</td>
+<td><code>taiwan-atlas</code> 套件，經簡化處理</td>
+</tr>
+<tr>
+<td>面積</td>
+<td>由界線圖資推算</td>
+</tr>
+<tr>
+<td>GDP</td>
+<td><strong>模擬值</strong>：以全國約 28.7 兆元，按人口與自訂係數分配</td>
+</tr>
+</tbody>
+</table>
+<h2>使用限制</h2>
+<ul>
+<li>GDP 不是官方統計，不可用於決策或對外引用。正式使用前請換成實際資料。</li>
+<li>面積與官方公告有差異。</li>
+<li>全台地圖上的金門、馬祖已向台灣本島移近。連江、金門、澎湖的下鑽畫面也不是實際相對位置。</li>
+<li>東沙、南沙、釣魚臺未顯示。</li>
+<li>資料固定內嵌於頁面，不會自動更新。</li>
+<li>目前沒有衛星影像底圖與熱力圖。</li>
+</ul>
+<h2>技術說明</h2>
+<p>單一 HTML 檔，使用原生 JavaScript 與 Canvas 2D 繪製立體效果，不依賴外部函式庫。地圖與人口資料直接內嵌在檔案中。</p></main></body></html>
